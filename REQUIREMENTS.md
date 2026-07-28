@@ -66,7 +66,50 @@ User query
 
 Everything sits behind logging/tracing so every request's full trajectory (which route, which chunks retrieved, which tools called) is inspectable after the fact.
 
-## 7. Tech stack and why
+## 7. Deployment lifecycle (one request, end to end)
+
+The diagram in section 6 shows the logical flow of a query through the code. This shows the same request as it actually crosses physical machines once deployed — three separate services, each hosted independently, talking to each other only over HTTP:
+
+```
+Browser (visitor)
+   |
+   |  loads UI, password gate (check_password())
+   v
+[Streamlit Community Cloud]  -- hosts & runs streamlit_app.py
+   |
+   |  HTTPS POST /chat  { session_id, message }
+   |  header: X-Api-Key
+   v
+[Render]  -- hosts uvicorn, which runs FastAPI (src/insightagent/api/app.py)
+   |
+   |-- verify_api_key()      -- reject (401) if header missing/wrong
+   |-- check_rate_limit()    -- reject (429) if session over quota
+   v
+chat()  ->  handle_query()  ->  router_pipeline.predict()
+   |
+   +-- simple_lookup  -->  answer_question()
+   |        |-- query_collection()   -> [Chroma -- local to this Render instance]
+   |        \-- generate_answer()    -> [Anthropic API -- external service]
+   |
+   \-- research_task /
+       action_request  -->  run_agent_loop()
+                |-- search_documents  -> [Chroma -- local]
+                |-- calculator, save_note -> local Python, no network call
+                |-- web_search        -> [Anthropic API -- server-side tool]
+                \-- messages.create() -> [Anthropic API -- external, each round]
+   |
+   v
+SESSIONS[session_id] updated with new messages; JSON response built
+   |
+   v
+back through Render (uvicorn)  -->  Streamlit Community Cloud  -->  Browser
+                                                                     (answer rendered,
+                                                                      history updated)
+```
+
+Three genuinely separate physical machines are involved on every single request: the visitor's own device, Render's server (FastAPI/uvicorn/Chroma/your Python code all run together here), and Anthropic's servers. Each only knows how to talk to the others through the specific contract we built for it (the `/chat` JSON shape and `X-Api-Key` header, or the Anthropic SDK's request format) -- none of them has any deeper knowledge of how the other actually works internally.
+
+## 8. Tech stack and why
 
 | Layer | Choice | Why |
 |---|---|---|
@@ -80,7 +123,7 @@ Everything sits behind logging/tracing so every request's full trajectory (which
 | CI | GitHub Actions | Free, standard, integrates directly with the repo |
 | Hosting | Render or Fly.io | Free tier, simple deploy path |
 
-## 8. Project structure
+## 9. Project structure
 
 ```
 InsightAgent/
@@ -101,7 +144,7 @@ InsightAgent/
   tests/                unit + eval tests
 ```
 
-## 9. Build phases
+## 10. Build phases
 
 1. **Design** — scope, requirements, architecture (this document)
 2. **Environment & repo scaffold** — project structure, dependencies, git, config
@@ -114,7 +157,7 @@ InsightAgent/
 9. **Deployment** — Docker, CI/CD, cloud hosting, observability, monitoring, rollback strategy
 10. **Production-readiness review** — final checklist pass before calling it done
 
-## 10. Definition of done
+## 11. Definition of done
 
 - [ ] Design finalized
 - [ ] Repo scaffolded, git initialized
