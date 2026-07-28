@@ -1,0 +1,69 @@
+query,label
+"What is our refund policy?",simple_lookup
+"How many vacation days do new hires get?",simple_lookup
+"whats the wifi password for the office",simple_lookup
+"Pricing for the enterprise plan?",simple_lookup
+"What time does the support team come online?",simple_lookup
+"Do we offer a free trial?",simple_lookup
+"What's the minimum contract length?",simple_lookup
+"How do I reset my password?",simple_lookup
+"Where is the nearest office location?",simple_lookup
+"What payment methods do you accept?",simple_lookup
+"Is there a mobile app available?",simple_lookup
+"What's our current uptime SLA?",simple_lookup
+"Who do I contact for billing issues?",simple_lookup
+"What languages does the product support?",simple_lookup
+"How long does shipping usually take?",simple_lookup
+"What's the cancellation policy?",simple_lookup
+"Can I get an invoice for last month?",simple_lookup
+"What's the max file upload size?",simple_lookup
+"Does the plan include customer support?",simple_lookup
+"What is the company's holiday schedule?",simple_lookup
+"What's our SLA and is it documented anywhere I can download?",simple_lookup
+"Compare last quarter's churn rate to this quarter's and explain the drivers",research_task
+"Pull together everything we know about competitor X's pricing strategy",research_task
+"I need a summary of how our onboarding process has changed over the last year",research_task
+"What are the pros and cons of our two vendor options?",research_task
+"Analyze the trends in customer complaints over the past six months",research_task
+"Summarize the key differences between our Q1 and Q2 product roadmaps",research_task
+"Put together a breakdown of which features drive the most support tickets",research_task
+"Research how our competitors handle enterprise onboarding and summarize the approaches",research_task
+"Give me an overview of all the changes made to the privacy policy this year",research_task
+"Compare the effectiveness of our two marketing campaigns from last quarter",research_task
+"Synthesize feedback from the last three customer surveys into a report",research_task
+"What patterns show up across the support tickets tagged as billing issues?",research_task
+"Explain how our pricing model has evolved since launch",research_task
+"Break down the reasons behind the drop in monthly active users",research_task
+"Compile a list of all product updates from the last release cycle and their impact",research_task
+"How does our retention rate compare across the three customer segments?",research_task
+"Summarize the main risks identified in the last three audit reports",research_task
+"What's the overall sentiment in customer feedback about the new dashboard?",research_task
+"Trace how the support escalation process has changed over the past year",research_task
+"Compare our current documentation against the previous version and note gaps",research_task
+"What's changed in the pricing policy and can you save that comparison to a file?",research_task
+"Can you tell me why churn increased last month?",research_task
+"Save this conversation as a text file",action_request
+"Email me a summary of today's findings",action_request
+"Create a note with the key takeaways from this doc",action_request
+"Download the pricing sheet as a PDF",action_request
+"Save the comparison report to my documents folder",action_request
+"Export this summary as a markdown file",action_request
+"Add a reminder to follow up on this next week",action_request
+"Generate a PDF of this analysis",action_request
+"Save these findings under a new file called notes.txt",action_request
+"Send this summary to the team channel",action_request
+"Create a calendar event for the follow-up meeting",action_request
+"Write this output to a spreadsheet",action_request
+"Save a copy of this answer for later reference",action_request
+"Log this issue in the tracker",action_request
+"Export the chat history to a file",action_request
+"Create a draft email with this summary",action_request
+"Save this list as a CSV file",action_request
+"Archive this conversation as a report",action_request
+"Look up our refund policy and email it to me",action_request
+"Save a note called refund_summary.txt summarizing what we just discussed about the refund policy",action_request
+"Save a note called pricing_notes.txt with a summary of what we covered on pricing",action_request
+"Create a file summarizing what we just discussed about the onboarding process",action_request
+"Write up what we talked about regarding the SLA and save it as a note",action_request
+"Save what we just covered about the privacy policy into a note called privacy_summary.txt",action_request
+"Save a note titled cancellation_summary.txt about the cancellation policy we discussed",action_request

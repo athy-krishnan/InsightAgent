@@ -1,0 +1,21 @@
+Refund and Cancellation Policy
+
+Overview
+This document describes our refund and cancellation policy for all subscription plans, effective for accounts created after January 2025.
+
+Eligibility for Refunds
+Customers on a monthly plan may request a full refund within 14 days of their initial purchase, provided the account has not exceeded 100 API calls or 5GB of data processing during that period. Customers on an annual plan are eligible for a prorated refund within the first 30 days, calculated based on the number of unused full months remaining.
+
+After the initial eligibility window, refunds are not issued for partial billing periods. If a customer cancels mid-cycle, they retain access to paid features until the end of the current billing period, but no partial refund is issued for the unused portion.
+
+Enterprise Contracts
+Enterprise customers with a signed annual contract are subject to the cancellation terms specified in their individual agreement, which supersede this general policy. Enterprise refund requests should be routed to the account's assigned customer success manager rather than general support.
+
+How to Request a Refund
+Refund requests must be submitted through the billing portal or by emailing billing@company.com with the account's registered email address and the reason for the request. Requests are typically processed within 5-7 business days. Refunds are issued to the original payment method; we do not issue refunds via alternate methods such as bank transfer unless the original payment method is no longer valid.
+
+Non-Refundable Items
+One-time setup fees, custom integration work, and add-on services purchased separately from the core subscription are non-refundable once the associated work has begun. Usage-based overage charges already incurred are also non-refundable.
+
+Chargebacks
+Customers are asked to contact support before initiating a chargeback with their bank or card issuer. Accounts with an open chargeback dispute may have service suspended until the dispute is resolved.

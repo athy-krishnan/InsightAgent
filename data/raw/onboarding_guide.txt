@@ -1,0 +1,17 @@
+New Customer Onboarding Guide
+
+Week 1: Account Setup
+New customers begin with an automated welcome email containing their API key, a link to documentation, and a short getting-started checklist. Customers on the Professional and Enterprise tiers are also assigned an onboarding specialist who reaches out within one business day to schedule a kickoff call.
+
+During the kickoff call, the onboarding specialist walks through account configuration, helps the customer identify their primary use case, and sets up any necessary integrations with the customer's existing tools. Starter tier customers do not receive a kickoff call but have access to a self-serve onboarding walkthrough within the product.
+
+Week 2: Implementation Support
+In the second week, customers are encouraged to complete their first integration using the sandbox environment before moving to production. Our documentation includes starter templates for the most common integration patterns. Professional and Enterprise customers can request a technical review of their integration before going live.
+
+This process has changed significantly over the past year. Previously, all customers regardless of tier received a mandatory implementation review before production access was granted, which created a bottleneck for smaller accounts. As of this year, only Enterprise customers require a mandatory review; Professional and Starter customers can self-serve into production once their sandbox testing looks correct, which has reduced average time-to-production from about three weeks down to roughly five days.
+
+Week 3-4: Go-Live and Follow-Up
+Once a customer moves to production, the onboarding specialist (for Professional and Enterprise tiers) schedules a 30-day check-in to review usage patterns, answer questions, and identify opportunities to use additional features. After this check-in, the account transitions from the onboarding team to general customer success or support.
+
+Common Onboarding Issues
+The most frequent onboarding blockers reported by customers are: confusion about API rate limits during sandbox testing, difficulty configuring SSO for Enterprise accounts (which typically requires coordination with the customer's own IT team), and uncertainty about which plan tier is appropriate for their expected usage volume.

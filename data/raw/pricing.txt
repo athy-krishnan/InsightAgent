@@ -1,0 +1,22 @@
+Pricing and Plans
+
+Plan Tiers
+We offer three subscription tiers: Starter, Professional, and Enterprise.
+
+The Starter plan costs $29 per month and includes up to 10,000 API calls, 10GB of storage, and email support with a 48-hour response target. It is intended for individual developers and small side projects.
+
+The Professional plan costs $99 per month and includes up to 100,000 API calls, 100GB of storage, priority email support with a 24-hour response target, and access to advanced analytics dashboards. This plan also includes two team seats; additional seats are $15 per seat per month.
+
+The Enterprise plan is custom-priced based on projected usage volume, number of seats, and required integrations. Enterprise plans include a dedicated customer success manager, a 99.9% uptime SLA, single sign-on (SSO) support, and a custom data retention policy. Enterprise pricing is negotiated directly with our sales team and is not published publicly.
+
+Annual Billing Discount
+All plans (except custom Enterprise agreements) receive a 15% discount when billed annually instead of monthly. Annual plans are billed as a single upfront payment.
+
+Free Trial
+New accounts receive a 14-day free trial of the Professional plan, with no credit card required to start. At the end of the trial, accounts are automatically downgraded to the Starter plan unless the customer selects a paid plan.
+
+Overage Charges
+If an account exceeds its plan's included API call or storage limits, overage charges apply at $0.001 per additional API call and $0.10 per additional GB of storage per month. Enterprise plans typically have overage terms negotiated as part of their contract instead of using these default rates.
+
+Changing Plans
+Customers can upgrade their plan at any time, with the new rate applied immediately on a prorated basis for the remainder of the billing cycle. Downgrades take effect at the start of the next billing cycle to avoid losing access to features already paid for in the current cycle.

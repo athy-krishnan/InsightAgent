@@ -1,0 +1,18 @@
+Refund Policy Summary
+
+Eligibility for Refunds:
+- Monthly Plans: Full refund available within 14 days of initial purchase, provided the account has not exceeded 100 API calls or 5GB of data processing during that period.
+- Annual Plans: Prorated refund available within the first 30 days, calculated based on the number of unused full months remaining.
+- After Initial Window: No refunds for partial billing periods after the eligibility window. Cancelling mid-cycle retains access until the end of the current billing period, but no partial refund is issued.
+
+How to Request a Refund:
+- Submit requests through the billing portal or by emailing billing@company.com with the account's registered email and reason for the request.
+- Requests are typically processed within 5-7 business days.
+- Refunds are issued to the original payment method.
+
+Non-Refundable Items:
+- One-time setup fees, custom integration work, and separately purchased add-on services are non-refundable once work has begun.
+- Usage-based overage charges already incurred are non-refundable.
+
+Enterprise Contracts:
+- Enterprise customers with a signed annual contract follow the cancellation terms in their individual agreement, which supersede this general policy.
